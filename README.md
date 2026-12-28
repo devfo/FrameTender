@@ -32,7 +32,7 @@ It does not promise more FPS. How much you notice depends on your PC and your ga
   - CS2 video settings, with the old and new values shown first
   - Windows Game Mode, mouse acceleration and background recording
 - **Undo:** for every change under "Performance", one by one or with "Undo all", even after closing the app.
-- **Update check:** shows a hint when there is a new version. It installs nothing, and you can turn it off.
+- **Updates:** FrameTender shows a hint when there is a new version, and you can turn this off. "Update now" downloads it, checks that it is complete and really comes from the maker of FrameTender, and restarts. Nothing is installed without your click.
 
 **Pro**
 
@@ -54,6 +54,10 @@ Pro is not available yet. The app shows "Free tier" at the top right.
 1. Download `FrameTender.exe` from the [newest release](https://github.com/devfo/FrameTender/releases/latest).
 2. Put it into its own folder, not directly into Downloads.
 3. Open it. There is no installation.
+
+**Updating:** if you have version 0.4.5 or older, download 0.5.0 by hand once more and replace your old `FrameTender.exe`. Later versions can be installed with "Update now" in the app. The file `FrameTender.sig` in a release is only for that check, you don't need to download it.
+
+If a new version causes problems, you can download an older one under [all versions](https://github.com/devfo/FrameTender/releases).
 
 To remove it, use "Delete FrameTender" in Settings. It can also undo your performance settings first.
 
@@ -83,7 +87,7 @@ Get-FileHash .\FrameTender.exe
 
 ## Privacy
 
-FrameTender has no account, no ads and no tracking. It goes online by itself only to ask GitHub for the newest version. Other pages, Windows settings and Steam open only when they are needed for something you clicked or turned on.
+FrameTender has no account, no ads and no tracking. It goes online by itself only to ask GitHub for the newest version, and downloads it only when you click "Update now". Other pages, Windows settings and Steam open only when they are needed for something you clicked or turned on.
 
 ## Feedback
 
