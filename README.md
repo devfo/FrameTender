@@ -1,2 +1,94 @@
 # FrameTender
-CS2 Optimization App
+
+FrameTender is a small Windows app for Counter-Strike 2 players. It clears shader caches, checks your PC for things that can slow games down, and changes settings for CS2 with an undo for each one.
+
+**[Download FrameTender.exe](https://github.com/devfo/FrameTender/releases/latest)** · Version 0.4.4 · 64-bit Windows 10 (1903 or newer) or Windows 11
+
+> [!NOTE]
+> **This is an early test version.** Few people have used it so far, and the AMD parts have not been tested on a real AMD graphics card yet. If something goes wrong, please [report it](https://github.com/devfo/FrameTender/issues/new).
+
+> [!WARNING]
+> **Use at your own risk.** FrameTender deletes shader files and changes settings on your PC. You alone decide to use it, and you carry the risk.
+
+![The start page of FrameTender with a "Clean" button for NVIDIA, AMD, DirectX and CS2 shaders, and "Clean all"](images/clean.png)
+
+![The "Performance" page of FrameTender with settings for the monitor, NVIDIA, CS2 and Windows, and "Undo all"](images/performance.png)
+
+## What it does
+
+Games save prepared graphics data, called shaders, on your PC. Clearing them can help if a game stutters or shows graphics errors, for example after a driver update. When you click "Clean", you see first what will be deleted.
+
+It does not promise more FPS. How much you notice depends on your PC and your games.
+
+## Free and Pro
+
+**Free**
+
+- **Clean shaders:** NVIDIA, AMD, DirectX and CS2, one by one or together with "Clean all".
+- **PC check:** shows RAM, drivers, power plan, Resizable BAR, the drive with CS2, startup apps and more. If something is worth a look, it explains what you can do. It only shows things and changes nothing.
+- **Performance:** change each setting with one click.
+  - the highest refresh rate of your monitor
+  - NVIDIA settings, only for CS2
+  - CS2 video settings, with the old and new values shown first
+  - Windows Game Mode, mouse acceleration and background recording
+- **Undo:** for every change under "Performance", one by one or with "Undo all", even after closing the app.
+- **Update check:** shows a hint when there is a new version. It installs nothing, and you can turn it off.
+
+**Pro**
+
+- **Automatic cleaning:** after a graphics driver update, every time you sign in to Windows, or after 1, 3 or 6 months. It is off until you turn it on.
+- **Hints and reminders:** after a graphics driver update and when your next clean is due, also as Windows notifications.
+- **Set all:** change all "Performance" settings in one go. You choose which ones.
+
+Pro is not available yet. The app shows "Free tier" at the top right.
+
+## Before you clean
+
+- Games can stutter at first while they rebuild their shaders.
+- Cleaning NVIDIA, AMD or DirectX also clears the shaders of your other games.
+- After a CS2 shader clean, Steam has to download these files again, which can be more than 1 GB. Only do this when you have time for the download.
+- Deleted shaders cannot be brought back with "Undo". Your games and Steam create or download them again.
+
+## Install and remove
+
+1. Download `FrameTender.exe` from the [newest release](https://github.com/devfo/FrameTender/releases/latest).
+2. Put it into its own folder, not directly into Downloads.
+3. Open it. There is no installation.
+
+To remove it, use "Delete FrameTender" in Settings. It can also undo your performance settings first.
+
+## Windows or your browser may warn you
+
+FrameTender is not signed, which would need a paid certificate. That is why Windows or your browser may say that the app is unknown or not commonly downloaded.
+
+- Only download it from this page, and compare the checksum below.
+- If Windows shows "Windows protected your PC", you can choose "More info" and then "Run anyway", if you trust the file.
+- If Smart App Control in Windows 11 blocks the app, there is no exception for a single app. Please don't turn off your protection just for FrameTender.
+
+### Virus scan and checksum
+
+Every version is checked with VirusTotal, which scans a file with many virus scanners at once. A single scanner can raise a false alarm, so look at the whole result.
+
+| Version | VirusTotal | SHA-256 checksum of `FrameTender.exe` |
+| --- | --- | --- |
+| 0.4.4 | [Scan result](https://www.virustotal.com/gui/file/bdce41679dc0631b8b6379f995642f3259608090d289c0be07f2314d654411c7) | `bdce41679dc0631b8b6379f995642f3259608090d289c0be07f2314d654411c7` |
+
+To check your file, open PowerShell in its folder and run this command. The result must match the checksum in the table; capital and small letters don't matter.
+
+```powershell
+Get-FileHash .\FrameTender.exe
+```
+
+## Privacy
+
+FrameTender has no account, no ads and no tracking. It goes online by itself only to ask GitHub for the newest version. Other pages, Windows settings and Steam open only when they are needed for something you clicked or turned on.
+
+## Feedback
+
+[Report a bug or suggest a feature](https://github.com/devfo/FrameTender/issues). The buttons in the app's Settings open a form that is already filled in with the app version, your Windows version and the last result, never with your name or folders. Nothing is sent until you submit it, and then everyone can read it.
+
+---
+
+FrameTender is not made or endorsed by Valve, NVIDIA, AMD or Microsoft.
+
+© 2026 devfo
