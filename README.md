@@ -2,7 +2,7 @@
 
 FrameTender is a small Windows app for Counter-Strike 2 (CS2) optimization. It clears shader caches, checks your PC for things that can slow games down, and changes settings for CS2 with an undo for each one.
 
-**[Download FrameTender.exe](https://github.com/devfo/FrameTender/releases/latest)** · Version 0.5.0 · 64-bit Windows 10 (1903 or newer) or Windows 11
+**[Download FrameTender.exe](https://github.com/devfo/FrameTender/releases/latest)** · Version 0.5.1 · 64-bit Windows 10 (1903 or newer) or Windows 11
 
 > [!NOTE]
 > **This is an early test version.** Few people have used it so far, and the AMD parts have not been tested on a real AMD graphics card yet. If something goes wrong, please [report it](https://github.com/devfo/FrameTender/issues/new).
@@ -75,6 +75,7 @@ Every version is checked with VirusTotal, which scans a file with many virus sca
 
 | Version | VirusTotal | SHA-256 checksum of `FrameTender.exe` |
 | --- | --- | --- |
+| 0.5.1 | [Scan result](https://www.virustotal.com/gui/file/9d549460318e4078c063db8d0443e5f3dc9acbaf4605b1f09b7a4a1ced565c29) | `9d549460318e4078c063db8d0443e5f3dc9acbaf4605b1f09b7a4a1ced565c29` |
 | 0.5.0 | [Scan result](https://www.virustotal.com/gui/file/514565f8697e28a6f3279bf46dd292e282718df2af9bad1b2fd5499f984a2a9c) | `514565f8697e28a6f3279bf46dd292e282718df2af9bad1b2fd5499f984a2a9c` |
 | 0.4.5 | [Scan result](https://www.virustotal.com/gui/file/ae65c304a53c35d39146f88abf014564bde8bc3fc7f3f44179bf3b48565f5205) | `ae65c304a53c35d39146f88abf014564bde8bc3fc7f3f44179bf3b48565f5205` |
 | 0.4.4 | [Scan result](https://www.virustotal.com/gui/file/bdce41679dc0631b8b6379f995642f3259608090d289c0be07f2314d654411c7) | `bdce41679dc0631b8b6379f995642f3259608090d289c0be07f2314d654411c7` |
