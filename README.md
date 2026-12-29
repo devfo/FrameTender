@@ -4,6 +4,8 @@ FrameTender is a small Windows app for Counter-Strike 2 (CS2) optimization. It c
 
 **[Download FrameTender.exe](https://github.com/devfo/FrameTender/releases/latest)** · Version 0.5.1 · 64-bit Windows 10 (1903 or newer) or Windows 11
 
+<br>
+
 > [!NOTE]
 > **This is an early test version.** Few people have used it so far, and the AMD parts have not been tested on a real AMD graphics card yet. If something goes wrong, please [report it](https://github.com/devfo/FrameTender/issues/new).
 
