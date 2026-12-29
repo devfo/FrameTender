@@ -33,6 +33,7 @@ It does not promise more FPS. How much you notice depends on your PC and your ga
   - Windows Game Mode, mouse acceleration and background recording
 - **Undo:** for every change under "Performance", one by one or with "Undo all", even after closing the app.
 - **Updates:** FrameTender shows a hint when there is a new version, and you can turn this off. "Update now" downloads it, checks that it is complete and really comes from the maker of FrameTender, and restarts. Nothing is installed without your click.
+- **Paused while CS2 runs:** while CS2 is running, FrameTender cleans and changes nothing on your PC. "PC check" and the lists still work.
 
 **Pro**
 
@@ -55,7 +56,7 @@ Pro is not available yet. The app shows "Free tier" at the top right.
 2. Put it into its own folder, not directly into Downloads.
 3. Open it. There is no installation.
 
-**Updating:** if you have version 0.4.5 or older, download 0.5.0 by hand once more and replace your old `FrameTender.exe`. Later versions can be installed with "Update now" in the app. The file `FrameTender.sig` in a release is only for that check, you don't need to download it.
+**Updating:** if you have version 0.4.5 or older, download the newest version by hand once more and replace your old `FrameTender.exe`. Later versions can be installed with "Update now" in the app. The file `FrameTender.sig` in a release is only for that check, you don't need to download it.
 
 If a new version causes problems, you can download an older one under [all versions](https://github.com/devfo/FrameTender/releases).
 
