@@ -1,6 +1,6 @@
 # FrameTender
 
-FrameTender is a small Windows app for Counter-Strike 2 players. It clears shader caches, checks your PC for things that can slow games down, and changes settings for CS2 with an undo for each one.
+FrameTender is a small Windows app for Counter-Strike 2 (CS2) optimization. It clears shader caches, checks your PC for things that can slow games down, and changes settings for CS2 with an undo for each one.
 
 **[Download FrameTender.exe](https://github.com/devfo/FrameTender/releases/latest)** · Version 0.5.0 · 64-bit Windows 10 (1903 or newer) or Windows 11
 
