@@ -40,6 +40,9 @@ It does not promise more FPS. How much you notice depends on your PC and your ga
 **Pro**
 
 - **Measure:** records CS2 while you play and shows your average FPS, the slowest 1% and every stutter. It also checks whether a driver on your PC may be behind the stutters, and compares two recordings, for example before and after a driver update.
+
+  ![The "Measure" page of FrameTender with a list of recordings, "Compare" and "Start measuring"](images/measure.png)
+
 - **Automatic cleaning:** after a graphics driver update, every time you sign in to Windows, or after 1, 3 or 6 months. It is off until you turn it on.
 - **Hints and reminders:** after a graphics driver update and when your next clean is due, also as Windows notifications.
 - **Set all:** change all "Performance" settings in one go. You choose which ones.
