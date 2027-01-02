@@ -2,7 +2,7 @@
 
 FrameTender is a small Windows app for Counter-Strike 2 (CS2) optimization. It clears shader caches, checks your PC for things that can slow games down, and changes settings for CS2 with an undo for each one.
 
-**[Download FrameTender.exe](https://github.com/devfo/FrameTender/releases/latest)** · Version 0.5.1 · 64-bit Windows 10 (1903 or newer) or Windows 11
+**[Download FrameTender.exe](https://github.com/devfo/FrameTender/releases/latest)** · Version 0.6.0 · 64-bit Windows 10 (1903 or newer) or Windows 11
 
 <br>
 
@@ -39,6 +39,7 @@ It does not promise more FPS. How much you notice depends on your PC and your ga
 
 **Pro**
 
+- **Measure:** records CS2 while you play and shows your average FPS, the slowest 1% and every stutter. It also checks whether a driver on your PC may be behind the stutters, and compares two recordings, for example before and after a driver update.
 - **Automatic cleaning:** after a graphics driver update, every time you sign in to Windows, or after 1, 3 or 6 months. It is off until you turn it on.
 - **Hints and reminders:** after a graphics driver update and when your next clean is due, also as Windows notifications.
 - **Set all:** change all "Performance" settings in one go. You choose which ones.
@@ -52,6 +53,13 @@ Pro is not available yet. The app shows "Free tier" at the top right.
 - After a CS2 shader clean, Steam has to download these files again, which can be more than 1 GB. Only do this when you have time for the download.
 - Deleted shaders cannot be brought back with "Undo". Your games and Steam create or download them again.
 
+## Before you measure
+
+- FrameTender starts CS2 in practice mode with the option `-insecure`, only for that one start. VAC, Valve's anti-cheat, is then off, and you can't join servers that use it. Before you play online, close CS2 and start it from Steam as always.
+- Windows asks for administrator rights before each recording.
+- It doesn't work while FACEIT Anti-Cheat is running. Nobody can promise how an anti-cheat reacts, so FrameTender only records in practice mode.
+- Recording can cost some FPS while it runs. If FrameTender names a driver, that is a sign, not proof.
+
 ## Install and remove
 
 1. Download `FrameTender.exe` from the [newest release](https://github.com/devfo/FrameTender/releases/latest).
@@ -62,7 +70,7 @@ Pro is not available yet. The app shows "Free tier" at the top right.
 
 If a new version causes problems, you can download an older one under [all versions](https://github.com/devfo/FrameTender/releases).
 
-To remove it, use "Delete FrameTender" in Settings. It can also undo your performance settings first.
+To remove it, use "Delete FrameTender" in Settings. It also deletes your recordings, and it can undo your performance settings first.
 
 ## Windows or your browser may warn you
 
@@ -78,6 +86,7 @@ Every version is checked with VirusTotal, which scans a file with many virus sca
 
 | Version | VirusTotal | SHA-256 checksum of `FrameTender.exe` |
 | --- | --- | --- |
+| 0.6.0 | [Scan result](https://www.virustotal.com/gui/file/110617baa6aa350eac2e155e6a1ba089f0c348437c962eceeb42042816880194) | `110617baa6aa350eac2e155e6a1ba089f0c348437c962eceeb42042816880194` |
 | 0.5.1 | [Scan result](https://www.virustotal.com/gui/file/9d549460318e4078c063db8d0443e5f3dc9acbaf4605b1f09b7a4a1ced565c29) | `9d549460318e4078c063db8d0443e5f3dc9acbaf4605b1f09b7a4a1ced565c29` |
 | 0.5.0 | [Scan result](https://www.virustotal.com/gui/file/514565f8697e28a6f3279bf46dd292e282718df2af9bad1b2fd5499f984a2a9c) | `514565f8697e28a6f3279bf46dd292e282718df2af9bad1b2fd5499f984a2a9c` |
 | 0.4.5 | [Scan result](https://www.virustotal.com/gui/file/ae65c304a53c35d39146f88abf014564bde8bc3fc7f3f44179bf3b48565f5205) | `ae65c304a53c35d39146f88abf014564bde8bc3fc7f3f44179bf3b48565f5205` |
@@ -92,6 +101,8 @@ Get-FileHash .\FrameTender.exe
 ## Privacy
 
 FrameTender has no account, no ads and no tracking. It goes online by itself only to ask GitHub for the newest version, and downloads it only when you click "Update now". Other pages, Windows settings and Steam open only when they are needed for something you clicked or turned on.
+
+Recordings from "Measure" stay on your PC. FrameTender doesn't upload them.
 
 ## Feedback
 
